@@ -1,0 +1,6 @@
+Flujo del sistema "Petición en 3 Clics"
+1. Un ciudadano crea una causa y completa la información solicitada.
+2. La causa queda registrada en la base de datos
+3. Otros ciudadanos pueden ingresar y apoyar la causa
+4. El sistema cuenta automáticamente el número de apoyos recibidos.
+5. Cuando la causa cumple los requisitos, el sistema genera un documento PDF con la petición para ser presentado a la entidad correspondiente.

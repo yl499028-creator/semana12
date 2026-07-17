@@ -1,0 +1,19 @@
+Modelo básico de datos
+
+Entidad: Causa
+
+id: Identificador único de la causa.
+titulo: limpieza
+descripcion: arias mas afectadas
+fecha: 15/07/2026
+
+Esta entidad sirve para almacenar la información principal de cada causa registrada.
+
+Entidad:  comunidad
+
+id: representantes de la comunidad
+causa_id: pertenecen a la comunidad 
+nombre: j.a.c.
+fecha: 15/07/2026
+
+Esta entidad sirve para registrar los apoyos que recibe cada causa y relacionarlos con ella.
